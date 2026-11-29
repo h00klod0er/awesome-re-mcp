@@ -1,5 +1,7 @@
 # Awesome Reverse-Engineering MCP & Tools
 
+**简体中文** · [English](README.en.md)
+
 专门收集**逆向工程相关 MCP**与**AI 辅助逆向工具**的精选清单。欢迎 PR 补充最新项目。
 
 > 范围：二进制逆向 / 反汇编 / 反编译 / 调试 / 动态插桩 / 符号执行相关的 MCP Server、Agent 插件与配套工具。  
