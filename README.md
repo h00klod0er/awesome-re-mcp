@@ -118,6 +118,8 @@ MCP 通常封装 DbgEng / dbgsrv / Preview 工具链。
 ## MCP · Binary Ninja
 
 > 主工具：[Binary Ninja](#binary-ninja)
+>
+> Binary Ninja 6.0 起内置[官方 MCP](https://docs.binary.ninja/guide/mcp.html)，可查询函数、符号、反汇编、IL 和反编译结果。GUI 版使用 HTTP；macOS/Linux 的 Commercial / Ultimate 版另提供 headless `stdio`。
 
 | 项目 | ★ | 更新 | 说明 | 备注 |
 |------|--:|------|------|------|
@@ -135,6 +137,7 @@ MCP 通常封装 DbgEng / dbgsrv / Preview 工具链。
 |------|--:|------|------|------|
 | [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) | 367| 2026-11-23| 官方 radare2 MCP | `r2pm` 安装；stdio / HTTP |
 | [jtsylve/re-mcp](https://github.com/jtsylve/re-mcp) | 181| 2026-09-18| IDA + Ghidra 统一接口 | 后续后端可扩展 |
+| [rootcastleco/Rei-Reverse-engineer](https://github.com/rootcastleco/Rei-Reverse-engineer) | 0| 2026-11-28| 本地静态分析：解析 PE / ELF / Wasm、比较样本结构 | stdio；早期项目，分析不执行样本 |
 
 ---
 
@@ -174,7 +177,11 @@ MCP 通常封装 DbgEng / dbgsrv / Preview 工具链。
 |------|--:|------|------|
 | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 50,372| 2026-11-22| x64dbg / x32dbg 本体 |
 | [vector35/warp](https://github.com/vector35/warp) | 68| 2025-11-05| Binary Ninja WARP（函数匹配 / 迁移） |
+| [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 56,092| 2026-11-29| 十六进制编辑器，支持用 Pattern Language 描述、解析和高亮文件结构 |
+| [google/bindiff](https://github.com/google/bindiff) | 3,256| 2026-11-26| 二进制函数与结构差异对比，支持 IDA、Binary Ninja、Ghidra |
 | [MCP](https://modelcontextprotocol.io/) | — | — | Model Context Protocol 规范 |
+
+安卓专用工具另见 [awesome-android-re](https://github.com/h00klod0er/awesome-android-re)。
 
 ---
 
