@@ -138,6 +138,7 @@ MCP 通常封装 DbgEng / dbgsrv / Preview 工具链。
 | [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) | 367| 2026-11-23| 官方 radare2 MCP | `r2pm` 安装；stdio / HTTP |
 | [jtsylve/re-mcp](https://github.com/jtsylve/re-mcp) | 181| 2026-09-18| IDA + Ghidra 统一接口 | 后续后端可扩展 |
 | [rootcastleco/Rei-Reverse-engineer](https://github.com/rootcastleco/Rei-Reverse-engineer) | 0| 2026-11-28| 本地静态分析：解析 PE / ELF / Wasm、比较样本结构 | stdio；早期项目，分析不执行样本 |
+| [morluto/rea](https://github.com/morluto/rea) | 482,811| 2026-11-29| 本地 CLI 与 MCP：原生程序静态分析，记录证据来源与分析局限 | stdio；深度分析依目标使用 Hopper / Ghidra / IDA / Kuna，Ghidra 支持无头模式 |
 
 ---
 
