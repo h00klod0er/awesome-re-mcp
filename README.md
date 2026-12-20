@@ -88,6 +88,7 @@ MCP 通常封装 DbgEng / dbgsrv / Preview 工具链。
 | [bromoket/x64dbg_mcp](https://github.com/bromoket/x64dbg_mcp) | 144| 2026-12-11| C++ 插件 REST（约 153 端点）+ npm stdio MCP | 默认 `127.0.0.1:27042`；`npx -y x64dbg-mcp-server` |
 | [john-mayhem/x32dbgMCP](https://github.com/john-mayhem/x32dbgMCP) | 13| 2025-11-09| 偏 x32dbg 的 MCP（48+ tools） | 架构类似：Python MCP ↔ 插件 HTTP |
 | [ouonet/x64dbg-mcp](https://github.com/ouonet/x64dbg-mcp) | 8| 2026-05-30| Node MCP：stdio / Streamable HTTP，可自动拉起调试器 | 按 PE 架构选 x32/x64；`npm i -g x64dbg-mcp` |
+| [ReMynd](https://remyndai.com) | - | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - |
 
 ---
 
